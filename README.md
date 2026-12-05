@@ -1,2 +1,22 @@
 # sql-learning-log
 - [ ] SELECT, DISTINCT, WHERE
+- [ ] ORDER BY, LIMIT
+- [ ] AND, OR, IN, BETWEEN, LIKE
+- [ ] COUNT, SUM, AVG, MIN, MAX
+- [ ] GROUP BY, HAVING
+- [ ] INNER, LEFT, RIGHT & FULL JOIN
+- [ ] SELF JOIN & CROSS JOIN
+- [ ] Subqueries & Correlated subqueries
+- [ ] EXISTS & NOT EXISTS
+- [ ] CASE STATEMENTS
+- [ ] CTEs
+- [ ] DATE & STRING Functions
+- [ ] Window functions
+- [ ] ROW_NUMBER, RANK & DENSE_RANK
+- [ ] LAG & LEAD
+- [ ] Running totals & Moving Avg
+- [ ] Indexes
+- [ ] Execution plans
+- [ ] Query optimization
+- [ ] Duplicate detection
+- [ ] Data quality queries
