@@ -1,10 +1,10 @@
 # sql-learning-log
-- [ ] SELECT, DISTINCT, WHERE
-- [ ] ORDER BY, LIMIT
-- [ ] AND, OR, IN, BETWEEN, LIKE
+- [X] SELECT, DISTINCT, WHERE
+- [X] ORDER BY, LIMIT
+- [X] AND, OR, IN, BETWEEN, LIKE
 - [ ] COUNT, SUM, AVG, MIN, MAX
 - [ ] GROUP BY, HAVING
-- [ ] INNER, LEFT, RIGHT & FULL JOIN
+- [X] INNER, LEFT, RIGHT & FULL JOIN
 - [ ] SELF JOIN & CROSS JOIN
 - [ ] Subqueries & Correlated subqueries
 - [ ] EXISTS & NOT EXISTS
