@@ -2,8 +2,8 @@
 - [X] SELECT, DISTINCT, WHERE
 - [X] ORDER BY, LIMIT
 - [X] AND, OR, IN, BETWEEN, LIKE
-- [ ] COUNT, SUM, AVG, MIN, MAX
-- [ ] GROUP BY, HAVING
+- [X] COUNT, SUM, AVG, MIN, MAX
+- [X] GROUP BY, HAVING
 - [X] INNER, LEFT, RIGHT & FULL JOIN
 - [ ] SELF JOIN & CROSS JOIN
 - [ ] Subqueries & Correlated subqueries
